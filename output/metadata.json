@@ -1,13 +1,13 @@
 {
-  "updated_at_unix": 1798222549,
+  "updated_at_unix": 1798258857,
   "published": 200,
   "limit": 200,
-  "source2": 813,
-  "ignored_source2": 608,
-  "parsed": 813,
-  "parsed_unique": 813,
+  "source2": 546,
+  "ignored_source2": 346,
+  "parsed": 546,
+  "parsed_unique": 546,
   "duplicates": 0,
-  "health_failed": 0,
-  "healthy": 813,
-  "duration_seconds": 75.96
+  "health_failed": 1,
+  "healthy": 545,
+  "duration_seconds": 72.468
 }
